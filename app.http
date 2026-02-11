@@ -1,0 +1,52 @@
+###
+POST http://localhost:3000/api/auth/user/register
+Content-Type: application/json
+
+{
+    "username":"test",
+    "password":"test123"
+}
+
+###
+POST http://localhost:3000/api/auth/user/login
+Content-Type: application/json
+
+{
+    "username":"test",
+    "password":"test123"
+}
+
+###
+GET http://localhost:3000/api/recipe
+
+###
+GET http://localhost:3000/api/recipe/owner
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3QiLCJwYXNzd29yZCI6IiQyYiQxMCRhclhSdDdDTUVNRE1tU1VPa1cxOXJPZlVqV1BqbXRUbGg0dU44SDhaRk8xQ1FNVXAzbEpsRyIsImlhdCI6MTc3MDgzMjEzMH0.zfZbXfqxFllZ2lom_cmpvriYwVYOgb4n0-0IMLQWdu8
+
+###
+POST http://localhost:3000/api/recipe
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3QiLCJwYXNzd29yZCI6IiQyYiQxMCRhclhSdDdDTUVNRE1tU1VPa1cxOXJPZlVqV1BqbXRUbGg0dU44SDhaRk8xQ1FNVXAzbEpsRyIsImlhdCI6MTc3MDgzMjEzMH0.zfZbXfqxFllZ2lom_cmpvriYwVYOgb4n0-0IMLQWdu8
+
+{
+    "title":"tomato rice",
+    "description":"it is a famous dish in india regularly intake by people"
+    ,
+    "instructions":"take a cup of rice and grinded tomato with chillies, then add some salt into grinded paste and mix with cooked rice."
+}
+
+###
+PUT http://localhost:3000/api/recipe/698cbc401f78161591cd97c4
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3QiLCJwYXNzd29yZCI6IiQyYiQxMCRhclhSdDdDTUVNRE1tU1VPa1cxOXJPZlVqV1BqbXRUbGg0dU44SDhaRk8xQ1FNVXAzbEpsRyIsImlhdCI6MTc3MDgzMjEzMH0.zfZbXfqxFllZ2lom_cmpvriYwVYOgb4n0-0IMLQWdu8
+
+{
+    "title":"tomato rice",
+    "description":"it is a famous dish in india regularly intake by people"
+    ,
+    "instructions":"take a cup of cooked rice and grinded tomato with chillies, then add some salt into grinded paste and mix with cooked rice."
+}
+
+###
+DELETE http://localhost:3000/api/recipe/698cc2642fcff3cd07da90b9
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3QiLCJwYXNzd29yZCI6IiQyYiQxMCRhclhSdDdDTUVNRE1tU1VPa1cxOXJPZlVqV1BqbXRUbGg0dU44SDhaRk8xQ1FNVXAzbEpsRyIsImlhdCI6MTc3MDgzMjEzMH0.zfZbXfqxFllZ2lom_cmpvriYwVYOgb4n0-0IMLQWdu8
